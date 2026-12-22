@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "6DTVDJV39L.edu.rice.ketopilot",
+          "6DTVDJV39L.edu.rice.ketopilot.beta"
+        ],
+        "components": [
+          { "/": "/s", "comment": "A KetoPilot share link: the share is after #." },
+          { "/": "/s/", "comment": "The same, with a trailing slash." }
+        ]
+      }
+    ]
+  }
+}

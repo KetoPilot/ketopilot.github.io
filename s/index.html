@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open in KetoPilot</title>
+<!-- The preview Messages shows for a share link (Ray, Dec 22, 2026:
+     share-messages-mockup): the same for every share, since what's shared
+     is after the # and never reaches this page's server. -->
+<meta property="og:title" content="Open in KetoPilot">
+<meta property="og:site_name" content="KetoPilot">
+<meta property="og:description" content="A meal, food or recipe shared from KetoPilot.">
+<meta property="og:image" content="https://ketopilot.github.io/ketopilot-icon.png">
+<meta property="og:type" content="website">
+<link rel="apple-touch-icon" href="/ketopilot-icon.png">
+<style>
+body{margin:0;font:17px/1.45 -apple-system,system-ui,sans-serif;background:#111315;color:#F2F3F5;display:flex;min-height:100vh;align-items:center;justify-content:center}
+main{max-width:420px;padding:28px;text-align:center}
+img{width:96px;height:96px;border-radius:22px}
+h1{font-size:24px;margin:16px 0 8px}
+p{color:#B8BEC7}
+a.btn{display:inline-block;margin-top:14px;background:#3CC8A0;color:#111;font-weight:700;padding:13px 22px;border-radius:24px;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+<img src="/ketopilot-icon.png" alt="KetoPilot">
+<h1>Something shared from KetoPilot</h1>
+<p id="has">On a phone with KetoPilot, a tap on this link in Messages opens it in the app. If this page opened instead, go back and touch and hold the link, then choose <b>Open in KetoPilot</b>.</p>
+<p>Don't have KetoPilot yet?</p>
+<a class="btn" href="https://ketopilot.github.io/KetoPilot/join/">Get the app</a>
+</main>
+<script>
+// The share is after the # (it never leaves this phone). Reading it here,
+// to show the meal or recipe without the app, comes in step 5.
+if (!location.hash) {
+  document.getElementById('has').textContent =
+    'This link is incomplete: part of it was cut off on the way. Ask for it again.';
+}
+</script>
+</body>
+</html>
