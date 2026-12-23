@@ -3,8 +3,8 @@
     "details": [
       {
         "appIDs": [
-          "6DTVDJV39L.edu.rice.ketopilot",
-          "6DTVDJV39L.edu.rice.ketopilot.beta"
+          "GRX36NK8BB.edu.rice.ketopilot",
+          "GRX36NK8BB.edu.rice.ketopilot.beta"
         ],
         "components": [
           { "/": "/s", "comment": "A KetoPilot share link: the share is after #." },
